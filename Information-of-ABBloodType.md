@@ -1,12 +1,9 @@
 สมาชิก:
 
-6309681333 นฤภร บุญยวง (DevOps engineer)
-
-6309681549 ธมลวรรณ พรหมทอง (Developer)
-
-6309682125 รชานนท์ สมบัติเจริญ (IT professional)
-
-6409682959 อรภิญญา แจ่มศรี (Cloud architect)
+* 6309681333 นฤภร บุญยวง (DevOps engineer)
+* 6309681549 ธมลวรรณ พรหมทอง (Developer)
+* 6309682125 รชานนท์ สมบัติเจริญ (IT professional)
+* 6409682959 อรภิญญา แจ่มศรี (Cloud architect)
 
 Motivation
 
