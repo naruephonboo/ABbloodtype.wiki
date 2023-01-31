@@ -24,17 +24,18 @@
 
 * นักศึกษาและบุคลากร หรือบุคคลทั่วไปที่ต้องการใช้รถโดยสารประจำทางในมหาวิทยาลัย
 
+# ระบบอื่นๆที่เกี่ยวข้องอย่างน้อย 3 ระบบ 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-e615df52-7fff-bb82-85c3-fa667fdf5503"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">ระบบอื่นๆที่เกี่ยวข้องอย่างน้อย 3 ระบบ&nbsp;</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-0b065838-7fff-276d-9c4e-25c18da99dc6"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">ระบบอื่นๆที่เกี่ยวข้องอย่างน้อย 3 ระบบ&nbsp;</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
-# ระบบที่เกี่ยวข้อง | คำอธิบาย | ความแตกต่าง
+ระบบที่เกี่ยวข้อง | คำอธิบาย | ความแตกต่าง
 -- | -- | --
 viabus | แอปพลิเคชันติดตามและนำทางระบบขนส่งประจำทางแบบเรียลไทม์ที่เชื่อมโยงทุกระบบคมนาคมเข้าไว้ด้วยกันในแอปฯ เดียว ทั้งรถเมล์ รถสองแถว รถไฟฟ้าบีทีเอส รถไฟฟ้าใต้ดิน รถไฟ เรือด่วน เรือข้ามฟาก และรถตู้ | ข้อแตกต่างของแอพ viabus และ NGVก็คือขอบเขตและกลุ่มเป้าหมาย ก็คือviabus เป็นการแสดงผลของรถขนสาธารณะแบบเรียลไทม์ จะอัปเดตข้อมูลเส้นทางสภาพจราจร คำนวณเวลาเดินทางบนฐานข้อมูลจริงและทันเหตุการณ์ตลอดเวลา เช่น ป้ายรถที่ถูกยกเลิก จุดไหนมีรถจอดเสีย เป็นต้น ส่วนของ NGV จะเน้นไปที่การใช้งานในมหาวิทยาลัย เป็นการติดตามรถที่โดยสารนักศึกษาในมหาวิทยาลัย เพื่อให้นักศึกษาสามารถจัดการเวลาในการเดินทางไปเรียนได้อย่างมีประสิทธิภาพ
 Google map | เเอพบริการค้นหาที่ตั้งบนแผนที่การค้นหาเส้นทาง และให้ข้อมูลเบื้องต้นของสถานที่นั้นๆ | เป็นเเอพที่ใช้ gps ในการส่งสัญญาณเหมือนกันเเต่ google map จะเป็นการบอกเส้นทางเเละคำนวนระยะทางจากจุดเริ่มต้นจนถึงปลายทางส่งมาที่อุปกรณ์อิเล็กทรอนิกส์ ซึ่ง รถบัส NGV นั้นจะเป็นการดูว่ารถบัสที่เรารอนั้นอีกกี่นาทีจะมาถึงโดยจะเป็นการเน้นใช้ภายในมหาวิทยาลัย
 moovit | แอพขนส่งสาธารณะที่ให้ข้อมูลเรียลไทม์เกี่ยวกับตารางรถบัสและรถไฟ เวลามาถึง และแผนที่เส้นทาง | ข้อแตกต่างหลักระหว่างแอพติดตามรถบัส NGV กับ Moovit คือขอบเขตและจุดเน้นของแอพ โดย Moovit เป็นแอพการขนส่งสาธารณะที่ครอบคลุม ซึ่งให้ข้อมูลแบบเรียลไทม์และมีการขนส่นหลายประเภท ได้แก่ รถประจำทาง รถไฟ และรถไฟใต้ดิน ส่วนแอพติดตามรถบัส NGV นั้นมุ่งเน้นไปที่การติดตามรถบัส NGV ภายในมหาวิทยาลัยโดยเฉพาะ
 
-</div></b><!--EndFragment-->
+</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span class="Apple-tab-span" style="white-space:pre;">	</span></span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
 
