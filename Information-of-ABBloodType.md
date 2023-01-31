@@ -27,7 +27,7 @@
 # ระบบอื่นๆที่เกี่ยวข้องอย่างน้อย 3 ระบบ 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-0b065838-7fff-276d-9c4e-25c18da99dc6"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">ระบบอื่นๆที่เกี่ยวข้องอย่างน้อย 3 ระบบ&nbsp;</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-0b065838-7fff-276d-9c4e-25c18da99dc6"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 ระบบที่เกี่ยวข้อง | คำอธิบาย | ความแตกต่าง
 -- | -- | --
