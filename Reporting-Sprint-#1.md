@@ -12,4 +12,7 @@
 * ทีมที่ 1 : ออกแบบ UX/UI ของตัวแอปพลิเคชันที่จะทำ
 * ทีมที่ 2 : เขียนหน้าเว็บ Front-end ในส่วนของหน้า Log-in
 
-## 06/03/2023
+## 06/03/2023 : นัดพูดคุยครั้งที่สาม
+* นัดรวมงานที่แบ่งไป
+* ทีมที่ 1 : https://www.figma.com/file/KHoOhABgbYaZ2mRAXTtC0T/Untitled?node-id=2%3A9&t=DstZolzJ5mTek5Cm-0
+* ทีมที่ 2 : 
