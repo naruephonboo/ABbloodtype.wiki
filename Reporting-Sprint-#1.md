@@ -18,3 +18,4 @@
 * ทีมที่ 2 : https://github.com/naruephonboo/ABbloodtype/tree/Sprint1
 
 หมายเหตู: ยังไม่ได้ทำการ upload ลง cloud เนื่องจากยังไม่ได้ศึกษาการอัพโหลดให้เป็น Mobile Application เพิ่มเติม
+
