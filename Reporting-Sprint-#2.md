@@ -1,2 +1,17 @@
 # Sprint #2
 ## 21/03/2023 : นัดพูดคุยครั้งแรก
+* วางแผนออกแบบหน้าตาของ figma ใน flow การทำง่านของผู็โดยสารกดจองรถ
+* แบ่งหน้าให้สมาชิกในกลุ่มไปออกแบบหน้า figma ในหน้าที่ตัวเองได้หรับมอบหมาย
+* นัดรวมงาน ในวันที่ 27/03/2023
+https://www.figma.com/file/KHoOhABgbYaZ2mRAXTtC0T/Untitled?t=crrJinJtAACWWYk1-0
+## 27/03/2023 : นัดรวมงาน figma 
+* รวบรวมงานแที่แต่ละคนได้รับมอบหมายละแก้ไขในส่วนที่ภายในกลุ่มคิดว่าควรแก้ไข
+* แบ่งหน้าที่ backend และ fontend
+* นัดวันรวมงานในวันที่ 1/03/2023
+## 1/03/2023 : นัดรวม code
+* ศึกษาในส่วนของ cognito เพื่อทำการทำ Authentication ของ user (สำเร็จ)
+* สร้าง user pool ของ cognito (สำเร็จ)
+* ทำการเชื่อมในส่วนของ backend กับ cognito ได้ (สำเร็จ)
+![image](https://user-images.githubusercontent.com/123473240/229543809-947d4de4-a00e-4e6e-a842-f5ed51d7ffd7.png)
+
+https://www.figma.com/file/KHoOhABgbYaZ2mRAXTtC0T/Untitled?t=crrJinJtAACWWYk1-0
