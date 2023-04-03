@@ -8,7 +8,7 @@
 * รวบรวมงานแที่แต่ละคนได้รับมอบหมายละแก้ไขในส่วนที่ภายในกลุ่มคิดว่าควรแก้ไข
 * แบ่งหน้าที่ backend และ fontend
 * นัดวันรวมงานในวันที่ 1/03/2023
-figma : https://www.figma.com/file/KHoOhABgbYaZ2mRAXTtC0T/Untitled?t=crrJinJtAACWWYk1-0
+* figma : https://www.figma.com/file/KHoOhABgbYaZ2mRAXTtC0T/Untitled?t=crrJinJtAACWWYk1-0
 
 ## 1/03/2023 : นัดรวม code
 * ศึกษาในส่วนของ cognito เพื่อทำการทำ Authentication ของ user (สำเร็จ)
