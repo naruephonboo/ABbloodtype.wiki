@@ -13,5 +13,5 @@ https://www.figma.com/file/KHoOhABgbYaZ2mRAXTtC0T/Untitled?t=crrJinJtAACWWYk1-0
 * สร้าง user pool ของ cognito (สำเร็จ)
 * ทำการเชื่อมในส่วนของ backend กับ cognito ได้ (สำเร็จ)
 ![image](https://user-images.githubusercontent.com/123473240/229543809-947d4de4-a00e-4e6e-a842-f5ed51d7ffd7.png)
-
-https://www.figma.com/file/KHoOhABgbYaZ2mRAXTtC0T/Untitled?t=crrJinJtAACWWYk1-0
+รูป virification code : ![image](https://user-images.githubusercontent.com/123473240/229544034-7e1bff68-6b0a-4513-9b76-58f4516f05b2.png)
+figma : https://www.figma.com/file/KHoOhABgbYaZ2mRAXTtC0T/Untitled?t=crrJinJtAACWWYk1-0
