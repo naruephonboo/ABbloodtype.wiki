@@ -29,7 +29,7 @@
 
 ### code บางส่วนของ Lambda function 
 <img width="646" alt="ภาพถ่ายหน้าจอ 2566-05-02 เวลา 23 53 13" src="https://user-images.githubusercontent.com/123485975/235734087-87f5ccee-4214-4ee0-a609-909af322e66e.png">
-### สามารถเชื่อมตัวเว็บกับ Lambda ได้แล้ว 
+
 
 
 
