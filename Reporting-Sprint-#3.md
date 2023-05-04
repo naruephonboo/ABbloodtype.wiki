@@ -30,6 +30,8 @@
 ### code บางส่วนของ Lambda function 
 <img width="646" alt="ภาพถ่ายหน้าจอ 2566-05-02 เวลา 23 53 13" src="https://user-images.githubusercontent.com/123485975/235734087-87f5ccee-4214-4ee0-a609-909af322e66e.png">
 
+### เชื่อมต่อ Lambda function เข้าไปในโปเจ็คโค้ดของเราสำเร็จ
+![image](https://user-images.githubusercontent.com/123485975/236110489-c74bc5d0-d08f-4d2c-bd37-d302049ef6df.png)
 
 
 
