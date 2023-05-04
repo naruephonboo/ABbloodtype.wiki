@@ -21,7 +21,7 @@
 ## 03/05/2023 : อัพพเดคงานและรวมงานบางส่วนที่สามารถรวมได้
 
 ## ผลงานที่ได้
-
+โค้ดอยู่ใน Branch ส่วน sprint 3
 ### ทดลอง Deploy แอพบางส่วนขึ้นไปโฮสต์สำเร็จโดยใช้ Amplify
 <img width="1110" alt="ภาพถ่ายหน้าจอ 2566-05-04 เวลา 12 16 26" src="https://user-images.githubusercontent.com/123485975/236117773-c66d5a01-12b4-4141-8995-b451620078d3.png">
 <img width="500" alt="ภาพถ่ายหน้าจอ 2566-05-04 เวลา 12 19 03" src="https://user-images.githubusercontent.com/123485975/236118058-a8301888-3aa1-4cdf-abcb-4437abb53fd6.png">
